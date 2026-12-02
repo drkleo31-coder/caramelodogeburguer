@@ -1,0 +1,6 @@
+{
+  "name": "Caramelo Dog & Burguer",
+  "description": "Experiência gastronômica digital e cardápio interativo da lanchonete Caramelo Dog & Burguer — Av. Germano Dix, 3085.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
